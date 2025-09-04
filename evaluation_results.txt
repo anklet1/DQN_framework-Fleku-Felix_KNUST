@@ -1,0 +1,7 @@
+Evaluation Results:
+Total Corrupted Rows (Ground Truth): 1
+Total Correct Repairs (TP): 0
+Total Attempts: 0
+Accuracy: 0.00
+Recall: 0.00
+Avg Time per Repair: 0.000000 sec
